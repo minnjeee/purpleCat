@@ -1,0 +1,52 @@
+# ===== Frontend (Vue 3 + Vite) =====
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+.vite/
+*.local
+*.tsbuildinfo
+.eslintcache
+
+# ===== Backend (Spring Boot + Gradle) =====
+.gradle/
+backend/build/
+backend/out/
+backend/bin/
+*.class
+*.jar
+*.war
+!**/gradle/wrapper/gradle-wrapper.jar
+hs_err_pid*
+
+# ===== 환경 변수 / 비밀 정보 =====
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+application-secret.yml
+application-secret.yaml
+*.pem
+*.key
+
+# ===== 로그 =====
+logs/
+*.log
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.classpath
+.project
+.settings/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Claude Code 개인 설정 =====
+.claude/settings.local.json
